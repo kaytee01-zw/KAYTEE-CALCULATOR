@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">KayTee Calculator</string>
+    <string name="mode_basic">Standard</string>
+    <string name="mode_scientific">Scientific</string>
+    <string name="history_title">History</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your completed equations will appear here so you can recall or copy them anytime.</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_use_result">Insert result</string>
+    <string name="history_use_expression">Edit expression</string>
+    <string name="themes_title">Customize Theme</string>
+    <string name="themes_palette">Color Palette</string>
+    <string name="themes_appearance">Appearance</string>
+    <string name="themes_key_shape">Key Shape</string>
+    <string name="themes_options">Preferences</string>
+    <string name="themes_dynamic_color">Match System Colors</string>
+    <string name="themes_dynamic_color_desc">Use Material You wallpaper colors (Android 12+)</string>
+    <string name="themes_haptics">Haptic Feedback</string>
+    <string name="themes_haptics_desc">Subtle tactile vibration on key presses</string>
+    <string name="themes_precision">Decimal Precision</string>
+    <string name="themes_memory_bar">Show Memory Row</string>
+    <string name="themes_memory_bar_desc">Keep MC, MR, M+, M− visible in scientific mode</string>
+    <string name="copied_to_clipboard">Copied %1$s</string>
+    <string name="cd_history">Open calculation history</string>
+    <string name="cd_themes">Customize calculator theme</string>
+    <string name="cd_toggle_scientific">Toggle scientific keypad</string>
+    <string name="cd_backspace">Delete last character</string>
+    <string name="cd_clear_all">Clear expression</string>
+    <string name="cd_equals">Calculate result</string>
+    <string name="cd_copy_result">Copy result to clipboard</string>
+    <string name="cd_close">Close</string>
+    <string name="error_divide_zero">Cannot divide by 0</string>
+    <string name="error_domain">Domain error</string>
+    <string name="error_syntax">Invalid expression</string>
+    <string name="error_overflow">Value too large</string>
+</resources>
